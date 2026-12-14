@@ -4,12 +4,20 @@ Manage AI assistant skills locally. Browse 100 built-in skills, scan local folde
 
 ## Downloads
 
-[Get v0.2.1 from the private release](https://github.com/m1441s/dev-kernel-skill-manager/releases/tag/v0.2.1). Download the ZIP for your platform and extract the complete archive. Python is bundled.
+[Download v0.2.1 from GitHub Releases](https://github.com/m1441s/dev-kernel-skill-manager/releases/tag/v0.2.1). Download the ZIP for your platform and extract the complete archive. Python is bundled.
 
 | Platform | Launch | Release status |
 | --- | --- | --- |
 | [macOS 13+ on Apple Silicon](source/Quick%20Start.txt) | Open the app in Finder | Ad-hoc signed and not notarized. Gatekeeper may block launch. |
 | [Windows 11 x64](windows/Windows%20Quick%20Start.txt) | Open the EXE alongside its engine folder | Unsigned preview. Requires .NET Framework 4.8 or later. Native Windows launch remains unverified. |
+
+## Screenshots
+
+| Browse the library | Choose a preset |
+| --- | --- |
+| ![Built-in library with skill details](docs/Library.png) | ![Nine editable skill presets](docs/Presets.png) |
+
+Captured on macOS in v0.2. The Windows preview uses a different interface.
 
 ## First run
 
