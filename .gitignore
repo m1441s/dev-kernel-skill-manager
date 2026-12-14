@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+/work/
+/output/
+/windows/work/
+/windows/output/
+*.zip
+.env
+.venv/

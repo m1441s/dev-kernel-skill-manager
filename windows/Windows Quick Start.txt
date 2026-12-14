@@ -1,0 +1,16 @@
+DEV KERNEL Skill Manager 0.2.1 for Windows x64
+
+The app is free for personal, noncommercial use. Commercial use requires prior written permission from the DEV KERNEL rights holder. Share the official release link. Redistribution requires separate permission. The bundled skills retain their MIT licenses. See LICENSE.txt.
+
+Preview build • Windows 11 x64 with .NET Framework 4.8 or newer. Python is included.
+Extract the complete ZIP to a short, local folder such as C:\Tools\DK. Keep engine next to the EXE. Launch DEV KERNEL Skill Manager 0.2.1.exe. The package is unsigned. Only run builds from a trusted source.
+
+Choose a source, search (Ctrl+F) or expand a group. A group check affects eligible matches. Selection counts include hidden checks. To load a preset choose it on the toolbar and click Select preset. Save and Reset affect only local preferences. Set category changes the highlighted item without editing its file.
+
+Discover online accepts search terms and public GitHub repository URLs. Open a repository, then preview a manifest and check files and licenses before importing. Imported files remain inactive. Inspect supporting files in a trusted text editor. Review lists the target and flags code. Apply stays disabled until you approve flagged files. Skill Manager never runs package scripts.
+
+Direct installation requires local agent and folder detection. Codex uses %USERPROFILE%\.agents\skills (shared), Claude Code uses .claude\skills, OpenCode uses .config\opencode\skills. Other destinations use manual export. Agent paths vary by installation. Add folder scans trusted local skill folders for this session. Reject network drives, junctions and symlinks. Store outside OneDrive or other synchronized folders. Installed skills shows matching local installation history only.
+
+Backups, preferences and inactive imports are stored under %LOCALAPPDATA%\DEV KERNEL Skill Manager. Roll back reverses one installation at a time and blocks if the installed contents changed. A batch can partially complete. No administrator privileges are needed.
+
+This preview was cross-compiled on macOS. Windows desktop operation still needs on-device testing. The optional --check-library argument runs a read-only engine smoke check (exit code 0 on success).

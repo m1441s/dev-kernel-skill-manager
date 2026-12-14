@@ -1,0 +1,53 @@
+DEV KERNEL Skill Manager Personal Use License 1.0
+Copyright (c) 2026 DEV KERNEL. All rights reserved except as granted below.
+
+Scope
+
+This license covers the original DEV KERNEL Skill Manager application code,
+application assets and build scripts in source and compiled form (the App),
+to the extent the rights holder controls those rights. It applies to version
+0.2.1 as distributed with this license.
+
+Free personal use
+
+An individual may download, install, run, inspect, compile, privately modify
+and make backup copies of the App free of charge for their own personal,
+noncommercial purposes, including private learning and hobby projects.
+Keep the license and copyright notices with your copies.
+
+Commercial permission
+
+Commercial use requires prior written permission from the DEV KERNEL rights
+holder. This includes internal business use, work for an employer's business
+or a paying client, paid services, and incorporating the App into a product
+or service offered for commercial advantage. This applies even if the App
+itself is provided free of charge.
+
+To request permission, contact the maintainer through the official DEV KERNEL
+distribution channel where you obtained the App. Describe the intended use,
+the organization, and any proposed distribution. A request alone does not
+grant permission.
+
+Sharing and other uses
+
+You may share a link to the official release. This license does not grant
+permission to redistribute, publish, sublicense or sell the App or modified
+copies of it. Uses outside the personal grant require prior written permission
+unless separately authorized. Nothing here limits rights under applicable law
+or permissions separately granted under the hosting platform's terms,
+including GitHub's public repository viewing and forking permissions.
+
+Separate components
+
+The bundled skills, imported skills, Python runtime and third-party materials
+remain under their own terms. This license places no additional restrictions
+on those materials. See each skill's LICENSE, THIRD_PARTY_NOTICES.md,
+Notices.txt and the relevant component notices. These terms do not restrict
+independent use of the MIT-licensed skills, including commercial use.
+
+Warranty and liability
+
+The App is provided as is, without warranties of any kind. To the fullest
+extent permitted by law, the rights holder disclaims implied warranties of
+merchantability, fitness for a particular purpose and noninfringement, and
+is not liable for damages arising from use of the App.

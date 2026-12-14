@@ -1,0 +1,25 @@
+DEV KERNEL Skill Manager 0.2.1 • Apple silicon • macOS 13 or later
+
+The app is free for personal, noncommercial use. Commercial use requires prior written permission from the DEV KERNEL rights holder. Share the official release link. Redistribution requires separate permission. The bundled skills retain their MIT licenses. See LICENSE.txt.
+
+
+Open the app in Finder on a local drive. It includes the Python engine. This is an ad-hoc signed build without Apple notarization. macOS may block downloaded copies. Verify distribution provenance before use.
+
+Library
+Scan runs at launch. Built-in Library contains 100 skills. Discovered Skills lists paths in known agent directories. Installed Skills shows packages whose current contents match this app’s installation history. Presence does not prove agent activation. Settings → Add folder includes a custom location until you quit. Select trusted dedicated skill directories only.
+
+Selection
+Press Command-F to search, Command-R to scan and Command-Return to review. Expand a group and click a name for details. Use Tab and Space with macOS Keyboard Navigation enabled. Group checks apply to eligible matches in the current view. Hidden checks remain included in the total. Choose All Skills and clear filters to see the whole library. Clear removes all checks. Selecting a preset replaces the selection. To edit it, adjust checks and use the preset’s … menu. Changing a category in the inspector updates only your local preferences.
+
+Discover Online
+Search anonymously or paste https://github.com/owner/repository. Results show up to 25 candidate repositories. Open one to verify its default branch tree. Category filters estimate categories from paths until preview. Open a package to check its license and preview instructions and file names. Import one package at a time. GitHub rate limits can require a wait. Queries and repository requests go to GitHub only when you use Discover Online.
+
+Imports
+Imports are inactive in Application Support. Choose All Skills → Filter → Source → Imported. Review the Markdown, origin and files before installation. A matching license is not a safety guarantee. The app accepts conservative license matches for MIT, Apache-2.0, BSD-2-Clause, BSD-3-Clause and CC0-1.0. Missing or conflicting evidence, unusual file layouts, links, nested skills, oversized trees or more than 60 files, 1 MB per file or 5 MB total can block imports. Review those packages separately. Scripts are never run by the app.
+
+Distribution
+Review shows planned additions and replacements. Codex uses ~/.agents/skills, shared with other assistants. Claude Code uses ~/.claude/skills and OpenCode uses ~/.config/opencode/skills. Direct installation requires an existing compatible directory and detected agent. Export to a separate local folder for other destinations. A batch may partially complete. Settings → Roll back reverses one installation at a time, newest first. Modified files block automatic restoration. Keep backups and preferences in ~/Library/Application Support/DEV KERNEL Skill Manager.
+
+Supporting files
+The review sheet flags scripts, runnable examples, source code, unfamiliar files and configuration. Use Show package in Finder to locate them for inspection in a trusted text editor. GitHub imports stay inactive and have no execute permission. Apply is disabled until you explicitly acknowledge the flagged files. If in doubt, cancel. Importing or installing never runs a package script.
+Support includes top-level Markdown guides, TypeScript examples, shell scripts and common resource types. Protected entries and unsupported types reject the entire package.
